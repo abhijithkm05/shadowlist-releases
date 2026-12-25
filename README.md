@@ -1,4 +1,4 @@
-# ShadowList — Official Android Releases
+# ShadowList - Official Android Releases
 
 Official signed Android APK releases and SHA-256 verification checksums for **[ShadowList](https://shadowlist.app)** — an offline-first, energy-based daily task manager, focus timer, micro-journal, and context-grounded Gemini AI coach for Web and Android.
 
